@@ -1,1 +1,2 @@
 This is DEV branch version
+This is conflict practice
